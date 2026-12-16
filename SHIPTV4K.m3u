@@ -21,13 +21,13 @@ udp://@233.18.204.215:5140
 udp://@233.18.204.209:5140
 #EXTINF:-1 tvg-id="180" tvg-name="欢笑剧场" tvg-logo="https://epg.deny.vip/df/欢笑剧场4K.png" group-title="地方",欢笑剧场4K
 udp://@233.18.204.205:5140
-#EXTINF:-1 tvg-id="258" tvg-name="贵州卫视" tvg-logo="https://epg.deny.vip/ws/beijing.png" group-title="卫视4K",贵州卫视4K
+#EXTINF:-1 tvg-id="258" tvg-name="贵州卫视" tvg-logo="https://epg.deny.vip/ws/guizhou.png" group-title="卫视4K",贵州卫视4K
 udp://@233.18.204.210:5140
-#EXTINF:-1 tvg-id="254" tvg-name="天津卫视" tvg-logo="https://epg.deny.vip/ws/beijing.png" group-title="卫视4K",天津卫视4K
+#EXTINF:-1 tvg-id="254" tvg-name="天津卫视" tvg-logo="https://epg.deny.vip/ws/tianjin.png" group-title="卫视4K",天津卫视4K
 udp://@233.18.204.233:5140
 #EXTINF:-1 tvg-id="254" tvg-name="LR卫视" tvg-logo="https://epg.deny.vip/ws/beijing.png" group-title="卫视4K",LR卫视4K
 udp://@233.18.204.216:5140
-#EXTINF:-1 tvg-id="252" tvg-name="江西卫视" tvg-logo="https://epg.deny.vip/ws/beijing.png" group-title="卫视4K",江西卫视4K
+#EXTINF:-1 tvg-id="252" tvg-name="江西卫视" tvg-logo="https://epg.deny.vip/ws/jiangxi.png" group-title="卫视4K",江西卫视4K
 udp://@233.18.204.234:5140
-#EXTINF:-1 tvg-id="257" tvg-name="重庆卫视" tvg-logo="https://epg.deny.vip/ws/beijing.png" group-title="卫视4K",重庆卫视4K
+#EXTINF:-1 tvg-id="257" tvg-name="重庆卫视" tvg-logo="https://epg.deny.vip/ws/chongqing.png" group-title="卫视4K",重庆卫视4K
 udp://@233.18.204.236:5140
